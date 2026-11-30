@@ -30,3 +30,10 @@ Vishwanath Vinod, Shaoheng Xu, Prasanga Samarasinghe, Amy Bastine, Thushara D. A
 [PDF](/papers/PNEKF.pdf)  &nbsp;
 [Code](https://github.com/Vishwanath-Vinod/Point-Neuron-Embedded-Kalman-Filter) &nbsp;
 [Slides](/papers/PNEKF_slides.pdf) &nbsp;
+
+## In the Works
+
+**Differentially Private State Space Models for synthetic text generation**
+[SSMs slides](/papers/SSM_slides.pdf)
+[MAMBA from scratch](https://github.com/Vishwanath-Vinod/MAMBA)
+
