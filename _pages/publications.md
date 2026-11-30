@@ -33,7 +33,7 @@ Vishwanath Vinod, Shaoheng Xu, Prasanga Samarasinghe, Amy Bastine, Thushara D. A
 
 ## In the Works
 
-**Differentially Private State Space Models for synthetic text generation**
-[SSMs slides](/papers/SSM_slides.pdf)
-[MAMBA from scratch](https://github.com/Vishwanath-Vinod/MAMBA)
+**Differentially Private State Space Models for synthetic text generation.**
+[SSMs slides](/papers/SSM_slides.pdf)  &nbsp;
+[MAMBA from scratch](https://github.com/Vishwanath-Vinod/MAMBA)  &nbsp;
 
