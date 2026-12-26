@@ -29,7 +29,7 @@ Vishwanath Vinod, Shaoheng Xu, Prasanga Samarasinghe, Amy Bastine, Thushara D. A
 *EUSIPCO (2026)*.  
 [PDF](/papers/PNEKF.pdf)  &nbsp;
 [Code](https://github.com/Vishwanath-Vinod/Point-Neuron-Embedded-Kalman-Filter) &nbsp;
-[Slides](/papers/PNEKF_slides.pdf) &nbsp;
+[Slides](/papers/PNEKF_Slides.pdf) &nbsp;
 
 ## In the Works
 
